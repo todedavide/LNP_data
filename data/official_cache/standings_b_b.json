@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:08:37.734533",
+  "updated_at": "2026-11-29T03:08:18.673694",
   "standings": [
     {
       "team": "Virtus Roma GVM",
@@ -94,11 +94,11 @@
     {
       "team": "OraSì Ravenna",
       "pts": 10,
-      "gp": 10,
+      "gp": 11,
       "wins": 5,
-      "losses": 5,
-      "pf": 773,
-      "ps": 784
+      "losses": 6,
+      "pf": 851,
+      "ps": 863
     },
     {
       "team": "Felice Scandone Avellino",
@@ -156,12 +156,12 @@
     },
     {
       "team": "Consultinvest Loreto Pesaro",
-      "pts": 0,
-      "gp": 10,
-      "wins": 0,
+      "pts": 2,
+      "gp": 11,
+      "wins": 1,
       "losses": 10,
-      "pf": 692,
-      "ps": 839
+      "pf": 771,
+      "ps": 917
     }
   ]
 }

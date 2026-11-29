@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:08:30.527981",
+  "updated_at": "2026-11-29T03:08:11.811809",
   "standings": [
     {
       "team": "LuxArm Lumezzane",
@@ -12,12 +12,12 @@
     },
     {
       "team": "A2A Leonessa Brescia",
-      "pts": 16,
-      "gp": 10,
-      "wins": 8,
+      "pts": 18,
+      "gp": 11,
+      "wins": 9,
       "losses": 2,
-      "pf": 780,
-      "ps": 733
+      "pf": 852,
+      "ps": 795
     },
     {
       "team": "Logiman Orzinuovi",
@@ -30,12 +30,12 @@
     },
     {
       "team": "SAE Scientifica-Soevis Legnano Knights",
-      "pts": 12,
-      "gp": 10,
-      "wins": 6,
+      "pts": 14,
+      "gp": 11,
+      "wins": 7,
       "losses": 4,
-      "pf": 689,
-      "ps": 664
+      "pf": 749,
+      "ps": 719
     },
     {
       "team": "UCC Assigeco Piacenza",
@@ -49,20 +49,20 @@
     {
       "team": "Siaz Basket Piazza Armerina",
       "pts": 12,
-      "gp": 10,
+      "gp": 11,
       "wins": 6,
-      "losses": 4,
-      "pf": 768,
-      "ps": 697
+      "losses": 5,
+      "pf": 823,
+      "ps": 757
     },
     {
       "team": "TAV Treviglio Brianza Basket",
       "pts": 12,
-      "gp": 10,
+      "gp": 11,
       "wins": 6,
-      "losses": 4,
-      "pf": 785,
-      "ps": 754
+      "losses": 5,
+      "pf": 849,
+      "ps": 827
     },
     {
       "team": "Infodrive Capo d'Orlando",
@@ -83,13 +83,13 @@
       "ps": 743
     },
     {
-      "team": "Adamant Ferrara",
+      "team": "Andrea Costa Imola",
       "pts": 10,
-      "gp": 10,
+      "gp": 11,
       "wins": 5,
-      "losses": 5,
-      "pf": 708,
-      "ps": 730
+      "losses": 6,
+      "pf": 723,
+      "ps": 794
     },
     {
       "team": "Rimadesio Desio",
@@ -101,13 +101,13 @@
       "ps": 756
     },
     {
-      "team": "Andrea Costa Imola",
-      "pts": 8,
-      "gp": 10,
-      "wins": 4,
+      "team": "Adamant Ferrara",
+      "pts": 10,
+      "gp": 11,
+      "wins": 5,
       "losses": 6,
-      "pf": 649,
-      "ps": 724
+      "pf": 770,
+      "ps": 802
     },
     {
       "team": "Myenergy Reggio Calabria",
@@ -117,6 +117,15 @@
       "losses": 6,
       "pf": 690,
       "ps": 701
+    },
+    {
+      "team": "Paffoni Fulgor Basket Omegna",
+      "pts": 8,
+      "gp": 11,
+      "wins": 4,
+      "losses": 7,
+      "pf": 785,
+      "ps": 830
     },
     {
       "team": "Rucker San Vendemiano",
@@ -137,22 +146,13 @@
       "ps": 800
     },
     {
-      "team": "Paffoni Fulgor Basket Omegna",
-      "pts": 6,
-      "gp": 10,
-      "wins": 3,
-      "losses": 7,
-      "pf": 712,
-      "ps": 766
-    },
-    {
       "team": "LTC Group Sangiorgese Basket",
       "pts": 6,
-      "gp": 10,
+      "gp": 11,
       "wins": 3,
-      "losses": 7,
-      "pf": 721,
-      "ps": 781
+      "losses": 8,
+      "pf": 791,
+      "ps": 855
     },
     {
       "team": "S4 Energia Vicenza",
