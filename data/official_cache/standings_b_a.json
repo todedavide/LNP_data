@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:08:11.811809",
+  "updated_at": "2026-11-30T03:09:48.422091",
   "standings": [
-    {
-      "team": "LuxArm Lumezzane",
-      "pts": 18,
-      "gp": 10,
-      "wins": 9,
-      "losses": 1,
-      "pf": 749,
-      "ps": 684
-    },
     {
       "team": "A2A Leonessa Brescia",
       "pts": 18,
@@ -20,13 +11,22 @@
       "ps": 795
     },
     {
+      "team": "LuxArm Lumezzane",
+      "pts": 18,
+      "gp": 11,
+      "wins": 9,
+      "losses": 2,
+      "pf": 797,
+      "ps": 753
+    },
+    {
       "team": "Logiman Orzinuovi",
-      "pts": 14,
-      "gp": 10,
-      "wins": 7,
+      "pts": 16,
+      "gp": 11,
+      "wins": 8,
       "losses": 3,
-      "pf": 826,
-      "ps": 721
+      "pf": 895,
+      "ps": 769
     },
     {
       "team": "SAE Scientifica-Soevis Legnano Knights",
@@ -39,21 +39,12 @@
     },
     {
       "team": "UCC Assigeco Piacenza",
-      "pts": 12,
-      "gp": 10,
-      "wins": 6,
-      "losses": 4,
-      "pf": 772,
-      "ps": 722
-    },
-    {
-      "team": "Siaz Basket Piazza Armerina",
-      "pts": 12,
+      "pts": 14,
       "gp": 11,
-      "wins": 6,
-      "losses": 5,
-      "pf": 823,
-      "ps": 757
+      "wins": 7,
+      "losses": 4,
+      "pf": 856,
+      "ps": 782
     },
     {
       "team": "TAV Treviglio Brianza Basket",
@@ -65,22 +56,31 @@
       "ps": 827
     },
     {
-      "team": "Infodrive Capo d'Orlando",
+      "team": "Siaz Basket Piazza Armerina",
       "pts": 12,
-      "gp": 10,
+      "gp": 11,
       "wins": 6,
-      "losses": 4,
-      "pf": 777,
-      "ps": 799
+      "losses": 5,
+      "pf": 823,
+      "ps": 757
     },
     {
       "team": "Moncada Energy Agrigento",
-      "pts": 10,
-      "gp": 10,
-      "wins": 5,
+      "pts": 12,
+      "gp": 11,
+      "wins": 6,
       "losses": 5,
-      "pf": 772,
-      "ps": 743
+      "pf": 855,
+      "ps": 815
+    },
+    {
+      "team": "Infodrive Capo d'Orlando",
+      "pts": 12,
+      "gp": 11,
+      "wins": 6,
+      "losses": 5,
+      "pf": 863,
+      "ps": 895
     },
     {
       "team": "Andrea Costa Imola",
@@ -92,15 +92,6 @@
       "ps": 794
     },
     {
-      "team": "Rimadesio Desio",
-      "pts": 10,
-      "gp": 10,
-      "wins": 5,
-      "losses": 5,
-      "pf": 732,
-      "ps": 756
-    },
-    {
       "team": "Adamant Ferrara",
       "pts": 10,
       "gp": 11,
@@ -110,13 +101,31 @@
       "ps": 802
     },
     {
+      "team": "Rimadesio Desio",
+      "pts": 10,
+      "gp": 11,
+      "wins": 5,
+      "losses": 6,
+      "pf": 804,
+      "ps": 839
+    },
+    {
+      "team": "Fiorenzuola Bees",
+      "pts": 8,
+      "gp": 11,
+      "wins": 4,
+      "losses": 7,
+      "pf": 857,
+      "ps": 869
+    },
+    {
       "team": "Myenergy Reggio Calabria",
       "pts": 8,
-      "gp": 10,
+      "gp": 11,
       "wins": 4,
-      "losses": 6,
-      "pf": 690,
-      "ps": 701
+      "losses": 7,
+      "pf": 750,
+      "ps": 785
     },
     {
       "team": "Paffoni Fulgor Basket Omegna",
@@ -130,20 +139,11 @@
     {
       "team": "Rucker San Vendemiano",
       "pts": 6,
-      "gp": 10,
+      "gp": 11,
       "wins": 3,
-      "losses": 7,
-      "pf": 790,
-      "ps": 769
-    },
-    {
-      "team": "Fiorenzuola Bees",
-      "pts": 6,
-      "gp": 10,
-      "wins": 3,
-      "losses": 7,
-      "pf": 787,
-      "ps": 800
+      "losses": 8,
+      "pf": 859,
+      "ps": 839
     },
     {
       "team": "LTC Group Sangiorgese Basket",
@@ -156,21 +156,21 @@
     },
     {
       "team": "S4 Energia Vicenza",
-      "pts": 2,
-      "gp": 10,
-      "wins": 1,
+      "pts": 4,
+      "gp": 11,
+      "wins": 2,
       "losses": 9,
-      "pf": 662,
-      "ps": 825
+      "pf": 758,
+      "ps": 911
     },
     {
-      "team": "LuxArm Lumezzane",
+      "team": "A2A Leonessa Brescia",
       "pts": 18,
-      "gp": 10,
+      "gp": 11,
       "wins": 9,
-      "losses": 1,
-      "pf": 749,
-      "ps": 684
+      "losses": 2,
+      "pf": 852,
+      "ps": 795
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-29T03:08:24.081490",
+  "updated_at": "2026-11-30T03:10:00.690545",
   "standings": [
+    {
+      "team": "Libertas Livorno 1947",
+      "pts": 22,
+      "gp": 12,
+      "wins": 11,
+      "losses": 1,
+      "pf": 0,
+      "ps": 0
+    },
     {
       "team": "Halley Campania Avellino Basket",
       "pts": 22,
@@ -11,19 +20,10 @@
       "ps": 0
     },
     {
-      "team": "Libertas Livorno 1947",
-      "pts": 20,
-      "gp": 11,
-      "wins": 10,
-      "losses": 1,
-      "pf": 0,
-      "ps": 0
-    },
-    {
       "team": "Flats Service Fortitudo Bologna",
-      "pts": 18,
-      "gp": 11,
-      "wins": 9,
+      "pts": 20,
+      "gp": 12,
+      "wins": 10,
       "losses": 2,
       "pf": 0,
       "ps": 0
@@ -47,29 +47,29 @@
       "ps": 0
     },
     {
-      "team": "Reale Mutua Torino",
-      "pts": 14,
-      "gp": 11,
-      "wins": 7,
-      "losses": 4,
-      "pf": 0,
-      "ps": 0
-    },
-    {
       "team": "Lumos Pistoia Basket",
-      "pts": 14,
-      "gp": 11,
-      "wins": 7,
+      "pts": 16,
+      "gp": 12,
+      "wins": 8,
       "losses": 4,
       "pf": 0,
       "ps": 0
     },
     {
       "team": "Valtur Brindisi",
-      "pts": 14,
-      "gp": 11,
-      "wins": 7,
+      "pts": 16,
+      "gp": 12,
+      "wins": 8,
       "losses": 4,
+      "pf": 0,
+      "ps": 0
+    },
+    {
+      "team": "Reale Mutua Torino",
+      "pts": 14,
+      "gp": 12,
+      "wins": 7,
+      "losses": 5,
       "pf": 0,
       "ps": 0
     },
@@ -84,9 +84,9 @@
     },
     {
       "team": "Banco di Sardegna Sassari",
-      "pts": 10,
-      "gp": 11,
-      "wins": 5,
+      "pts": 12,
+      "gp": 12,
+      "wins": 6,
       "losses": 6,
       "pf": 0,
       "ps": 0
@@ -103,18 +103,18 @@
     {
       "team": "Elachem Vigevano 1955",
       "pts": 10,
-      "gp": 11,
+      "gp": 12,
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "pf": 0,
       "ps": 0
     },
     {
       "team": "Unieuro Forlì",
       "pts": 10,
-      "gp": 11,
+      "gp": 12,
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "pf": 0,
       "ps": 0
     },
@@ -128,11 +128,20 @@
       "ps": 0
     },
     {
+      "team": "La T Tecnica Gema Montecatini",
+      "pts": 6,
+      "gp": 12,
+      "wins": 3,
+      "losses": 9,
+      "pf": 0,
+      "ps": 0
+    },
+    {
       "team": "ProValue Juvecaserta 2021",
       "pts": 6,
-      "gp": 11,
+      "gp": 12,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "pf": 0,
       "ps": 0
     },
@@ -148,15 +157,6 @@
     {
       "team": "Ferraroni Juvi Cremona 1952",
       "pts": 4,
-      "gp": 11,
-      "wins": 2,
-      "losses": 9,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "Sella Cento",
-      "pts": 4,
       "gp": 12,
       "wins": 2,
       "losses": 10,
@@ -166,18 +166,18 @@
     {
       "team": "Crifo Wines Ruvo di Puglia",
       "pts": 4,
-      "gp": 11,
+      "gp": 12,
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "pf": 0,
       "ps": 0
     },
     {
-      "team": "La T Tecnica Gema Montecatini",
+      "team": "Sella Cento",
       "pts": 4,
-      "gp": 11,
+      "gp": 12,
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "pf": 0,
       "ps": 0
     }

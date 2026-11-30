@@ -1,95 +1,104 @@
 {
-  "updated_at": "2026-11-29T03:08:18.673694",
+  "updated_at": "2026-11-30T03:09:55.398136",
   "standings": [
     {
       "team": "Virtus Roma GVM",
       "pts": 18,
-      "gp": 10,
+      "gp": 11,
       "wins": 9,
-      "losses": 1,
-      "pf": 822,
-      "ps": 679
+      "losses": 2,
+      "pf": 883,
+      "ps": 763
     },
     {
       "team": "Verodol CBD Pielle Livorno",
-      "pts": 14,
-      "gp": 10,
-      "wins": 7,
+      "pts": 16,
+      "gp": 11,
+      "wins": 8,
       "losses": 3,
-      "pf": 822,
-      "ps": 745
-    },
-    {
-      "team": "Umana San Giobbe Chiusi",
-      "pts": 14,
-      "gp": 10,
-      "wins": 7,
-      "losses": 3,
-      "pf": 852,
-      "ps": 776
+      "pf": 906,
+      "ps": 806
     },
     {
       "team": "Ristopro Fabriano",
       "pts": 14,
-      "gp": 10,
+      "gp": 11,
       "wins": 7,
-      "losses": 3,
-      "pf": 812,
-      "ps": 808
+      "losses": 4,
+      "pf": 879,
+      "ps": 881
+    },
+    {
+      "team": "Skills4u Napoli Est",
+      "pts": 14,
+      "gp": 11,
+      "wins": 7,
+      "losses": 4,
+      "pf": 901,
+      "ps": 895
+    },
+    {
+      "team": "Benacquista Assicurazioni Latina",
+      "pts": 14,
+      "gp": 11,
+      "wins": 7,
+      "losses": 4,
+      "pf": 873,
+      "ps": 851
+    },
+    {
+      "team": "Umana San Giobbe Chiusi",
+      "pts": 14,
+      "gp": 11,
+      "wins": 7,
+      "losses": 4,
+      "pf": 926,
+      "ps": 863
+    },
+    {
+      "team": "Sendero Mens Sana Siena",
+      "pts": 14,
+      "gp": 11,
+      "wins": 7,
+      "losses": 4,
+      "pf": 911,
+      "ps": 867
     },
     {
       "team": "Fabo Herons Montecatini",
       "pts": 14,
-      "gp": 10,
+      "gp": 11,
       "wins": 7,
-      "losses": 3,
-      "pf": 749,
-      "ps": 737
-    },
-    {
-      "team": "Skills4u Napoli Est",
-      "pts": 12,
-      "gp": 10,
-      "wins": 6,
       "losses": 4,
-      "pf": 805,
-      "ps": 805
-    },
-    {
-      "team": "Benacquista Assicurazioni Latina",
-      "pts": 12,
-      "gp": 10,
-      "wins": 6,
-      "losses": 4,
-      "pf": 786,
-      "ps": 777
+      "pf": 815,
+      "ps": 822
     },
     {
       "team": "Tema Sinergie Faenza",
       "pts": 12,
-      "gp": 10,
+      "gp": 11,
       "wins": 6,
-      "losses": 4,
-      "pf": 801,
-      "ps": 724
+      "losses": 5,
+      "pf": 901,
+      "ps": 826
     },
     {
-      "team": "Sendero Mens Sana Siena",
-      "pts": 12,
-      "gp": 10,
-      "wins": 6,
-      "losses": 4,
-      "pf": 826,
-      "ps": 801
+      "team": "Felice Scandone Avellino",
+      "pts": 10,
+      "gp": 11,
+      "wins": 5,
+      "losses": 6,
+      "pf": 816,
+      "ps": 817
     },
     {
       "team": "Liofilchem Roseto",
       "pts": 10,
-      "gp": 10,
+      "gp": 11,
       "wins": 5,
-      "losses": 5,
-      "pf": 856,
-      "ps": 793
+      "losses": 6,
+      "pf": 946,
+      "ps": 889
     },
     {
       "team": "OraSì Ravenna",
@@ -101,58 +110,49 @@
       "ps": 863
     },
     {
-      "team": "Felice Scandone Avellino",
+      "team": "Basketball Club Lucca",
       "pts": 8,
-      "gp": 10,
+      "gp": 11,
       "wins": 4,
-      "losses": 6,
-      "pf": 739,
-      "ps": 761
+      "losses": 7,
+      "pf": 845,
+      "ps": 892
     },
     {
-      "team": "Basketball Club Lucca",
-      "pts": 6,
-      "gp": 10,
-      "wins": 3,
+      "team": "Consorzio Leonardo Dany Quarrata",
+      "pts": 8,
+      "gp": 11,
+      "wins": 4,
       "losses": 7,
-      "pf": 743,
-      "ps": 792
+      "pf": 827,
+      "ps": 877
+    },
+    {
+      "team": "Solbat Golfo Piombino",
+      "pts": 8,
+      "gp": 11,
+      "wins": 4,
+      "losses": 7,
+      "pf": 822,
+      "ps": 875
     },
     {
       "team": "Allianz Pazienza Cestistica San Severo",
       "pts": 6,
-      "gp": 10,
+      "gp": 11,
       "wins": 3,
-      "losses": 7,
-      "pf": 803,
-      "ps": 850
+      "losses": 8,
+      "pf": 859,
+      "ps": 927
     },
     {
       "team": "Luiss Roma",
       "pts": 6,
-      "gp": 10,
+      "gp": 11,
       "wins": 3,
-      "losses": 7,
-      "pf": 811,
-      "ps": 891
-    },
-    {
-      "team": "Consorzio Leonardo Dany Quarrata",
-      "pts": 6,
-      "gp": 10,
-      "wins": 3,
-      "losses": 7,
-      "pf": 754,
-      "ps": 810
-    },
-    {
-      "team": "Solbat Golfo Piombino",
-      "pts": 6,
-      "gp": 10,
-      "wins": 3,
-      "losses": 7,
-      "pf": 724,
-      "ps": 798
+      "losses": 8,
+      "pf": 888,
+      "ps": 989
     },
     {
       "team": "Consultinvest Loreto Pesaro",
