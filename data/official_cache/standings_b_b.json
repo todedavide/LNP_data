@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:10:32.962644",
+  "updated_at": "2026-12-04T03:08:32.701639",
   "standings": [
     {
       "team": "Virtus Roma GVM",
@@ -17,7 +17,7 @@
       "wins": 8,
       "losses": 3,
       "pf": 906,
-      "ps": 806
+      "ps": 805
     },
     {
       "team": "Ristopro Fabriano",
@@ -34,7 +34,7 @@
       "gp": 11,
       "wins": 7,
       "losses": 4,
-      "pf": 901,
+      "pf": 903,
       "ps": 895
     },
     {
@@ -52,7 +52,7 @@
       "gp": 11,
       "wins": 7,
       "losses": 4,
-      "pf": 926,
+      "pf": 929,
       "ps": 863
     },
     {
@@ -160,8 +160,8 @@
       "gp": 11,
       "wins": 1,
       "losses": 10,
-      "pf": 771,
-      "ps": 917
+      "pf": 770,
+      "ps": 922
     }
   ]
 }

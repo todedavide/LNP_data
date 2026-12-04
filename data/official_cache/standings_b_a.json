@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:10:26.161667",
+  "updated_at": "2026-12-04T03:08:26.012620",
   "standings": [
     {
       "team": "A2A Leonessa Brescia",
@@ -53,7 +53,7 @@
       "wins": 6,
       "losses": 5,
       "pf": 849,
-      "ps": 827
+      "ps": 828
     },
     {
       "team": "Siaz Basket Piazza Armerina",
@@ -61,7 +61,7 @@
       "gp": 11,
       "wins": 6,
       "losses": 5,
-      "pf": 823,
+      "pf": 824,
       "ps": 757
     },
     {
@@ -70,7 +70,7 @@
       "gp": 11,
       "wins": 6,
       "losses": 5,
-      "pf": 855,
+      "pf": 857,
       "ps": 815
     },
     {
@@ -134,7 +134,7 @@
       "wins": 4,
       "losses": 7,
       "pf": 785,
-      "ps": 830
+      "ps": 832
     },
     {
       "team": "Rucker San Vendemiano",
