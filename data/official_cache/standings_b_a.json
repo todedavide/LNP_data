@@ -1,32 +1,23 @@
 {
-  "updated_at": "2026-12-06T03:08:55.635427",
+  "updated_at": "2026-12-07T03:09:26.549169",
   "standings": [
+    {
+      "team": "LuxArm Lumezzane",
+      "pts": 20,
+      "gp": 12,
+      "wins": 10,
+      "losses": 2,
+      "pf": 888,
+      "ps": 817
+    },
     {
       "team": "A2A Leonessa Brescia",
       "pts": 18,
-      "gp": 11,
+      "gp": 12,
       "wins": 9,
-      "losses": 2,
-      "pf": 852,
-      "ps": 795
-    },
-    {
-      "team": "LuxArm Lumezzane",
-      "pts": 18,
-      "gp": 11,
-      "wins": 9,
-      "losses": 2,
-      "pf": 795,
-      "ps": 753
-    },
-    {
-      "team": "Logiman Orzinuovi",
-      "pts": 16,
-      "gp": 11,
-      "wins": 8,
       "losses": 3,
-      "pf": 895,
-      "ps": 767
+      "pf": 926,
+      "ps": 876
     },
     {
       "team": "SAE Scientifica-Soevis Legnano Knights",
@@ -39,39 +30,48 @@
     },
     {
       "team": "UCC Assigeco Piacenza",
-      "pts": 14,
-      "gp": 11,
-      "wins": 7,
+      "pts": 16,
+      "gp": 12,
+      "wins": 8,
       "losses": 4,
-      "pf": 856,
-      "ps": 782
+      "pf": 941,
+      "ps": 844
+    },
+    {
+      "team": "Logiman Orzinuovi",
+      "pts": 16,
+      "gp": 12,
+      "wins": 8,
+      "losses": 4,
+      "pf": 980,
+      "ps": 859
+    },
+    {
+      "team": "Siaz Basket Piazza Armerina",
+      "pts": 14,
+      "gp": 12,
+      "wins": 7,
+      "losses": 5,
+      "pf": 916,
+      "ps": 842
+    },
+    {
+      "team": "Infodrive Capo d'Orlando",
+      "pts": 14,
+      "gp": 12,
+      "wins": 7,
+      "losses": 5,
+      "pf": 944,
+      "ps": 969
     },
     {
       "team": "TAV Treviglio Brianza Basket",
       "pts": 12,
-      "gp": 11,
-      "wins": 6,
-      "losses": 5,
-      "pf": 849,
-      "ps": 828
-    },
-    {
-      "team": "Rimadesio Desio",
-      "pts": 12,
       "gp": 12,
       "wins": 6,
       "losses": 6,
-      "pf": 894,
-      "ps": 898
-    },
-    {
-      "team": "Siaz Basket Piazza Armerina",
-      "pts": 12,
-      "gp": 11,
-      "wins": 6,
-      "losses": 5,
-      "pf": 824,
-      "ps": 757
+      "pf": 911,
+      "ps": 913
     },
     {
       "team": "Moncada Energy Agrigento",
@@ -83,13 +83,13 @@
       "ps": 893
     },
     {
-      "team": "Infodrive Capo d'Orlando",
+      "team": "Rimadesio Desio",
       "pts": 12,
-      "gp": 11,
+      "gp": 12,
       "wins": 6,
-      "losses": 5,
-      "pf": 863,
-      "ps": 895
+      "losses": 6,
+      "pf": 894,
+      "ps": 898
     },
     {
       "team": "Andrea Costa Imola",
@@ -112,20 +112,38 @@
     {
       "team": "Adamant Ferrara",
       "pts": 10,
-      "gp": 11,
+      "gp": 12,
       "wins": 5,
-      "losses": 6,
-      "pf": 770,
-      "ps": 802
+      "losses": 7,
+      "pf": 834,
+      "ps": 895
     },
     {
       "team": "Myenergy Reggio Calabria",
       "pts": 8,
-      "gp": 11,
+      "gp": 12,
       "wins": 4,
-      "losses": 7,
-      "pf": 750,
-      "ps": 785
+      "losses": 8,
+      "pf": 820,
+      "ps": 860
+    },
+    {
+      "team": "Rucker San Vendemiano",
+      "pts": 8,
+      "gp": 12,
+      "wins": 4,
+      "losses": 8,
+      "pf": 952,
+      "ps": 931
+    },
+    {
+      "team": "LTC Group Sangiorgese Basket",
+      "pts": 8,
+      "gp": 12,
+      "wins": 4,
+      "losses": 8,
+      "pf": 866,
+      "ps": 925
     },
     {
       "team": "Paffoni Fulgor Basket Omegna",
@@ -137,40 +155,22 @@
       "ps": 923
     },
     {
-      "team": "Rucker San Vendemiano",
-      "pts": 6,
-      "gp": 11,
-      "wins": 3,
-      "losses": 8,
-      "pf": 859,
-      "ps": 839
-    },
-    {
-      "team": "LTC Group Sangiorgese Basket",
-      "pts": 6,
-      "gp": 11,
-      "wins": 3,
-      "losses": 8,
-      "pf": 791,
-      "ps": 855
-    },
-    {
       "team": "S4 Energia Vicenza",
       "pts": 4,
-      "gp": 11,
+      "gp": 12,
       "wins": 2,
-      "losses": 9,
-      "pf": 758,
-      "ps": 911
+      "losses": 10,
+      "pf": 850,
+      "ps": 1004
     },
     {
-      "team": "A2A Leonessa Brescia",
-      "pts": 18,
-      "gp": 11,
-      "wins": 9,
+      "team": "LuxArm Lumezzane",
+      "pts": 20,
+      "gp": 12,
+      "wins": 10,
       "losses": 2,
-      "pf": 852,
-      "ps": 795
+      "pf": 888,
+      "ps": 817
     }
   ]
 }
