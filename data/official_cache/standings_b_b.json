@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09T03:09:41.475003",
+  "updated_at": "2026-12-10T03:09:03.498221",
   "standings": [
     {
       "team": "Virtus Roma GVM",
-      "pts": 20,
-      "gp": 12,
-      "wins": 10,
+      "pts": 22,
+      "gp": 13,
+      "wins": 11,
       "losses": 2,
-      "pf": 988,
-      "ps": 839
+      "pf": 1076,
+      "ps": 912
     },
     {
       "team": "Benacquista Assicurazioni Latina",
@@ -49,11 +49,11 @@
     {
       "team": "Umana San Giobbe Chiusi",
       "pts": 14,
-      "gp": 12,
+      "gp": 13,
       "wins": 7,
-      "losses": 5,
-      "pf": 1010,
-      "ps": 955
+      "losses": 6,
+      "pf": 1083,
+      "ps": 1043
     },
     {
       "team": "Tema Sinergie Faenza",
