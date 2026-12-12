@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:09:58.479325",
+  "updated_at": "2026-12-12T03:08:15.576512",
   "standings": [
     {
       "team": "LuxArm Lumezzane",
@@ -67,11 +67,11 @@
     {
       "team": "TAV Treviglio Brianza Basket",
       "pts": 12,
-      "gp": 12,
+      "gp": 13,
       "wins": 6,
-      "losses": 6,
-      "pf": 911,
-      "ps": 913
+      "losses": 7,
+      "pf": 965,
+      "ps": 975
     },
     {
       "team": "Moncada Energy Agrigento",
@@ -93,21 +93,12 @@
     },
     {
       "team": "Andrea Costa Imola",
-      "pts": 10,
-      "gp": 12,
-      "wins": 5,
+      "pts": 12,
+      "gp": 13,
+      "wins": 6,
       "losses": 7,
-      "pf": 782,
-      "ps": 884
-    },
-    {
-      "team": "Fiorenzuola Bees",
-      "pts": 10,
-      "gp": 12,
-      "wins": 5,
-      "losses": 7,
-      "pf": 948,
-      "ps": 946
+      "pf": 844,
+      "ps": 938
     },
     {
       "team": "Adamant Ferrara",
@@ -117,6 +108,15 @@
       "losses": 7,
       "pf": 834,
       "ps": 895
+    },
+    {
+      "team": "Fiorenzuola Bees",
+      "pts": 10,
+      "gp": 12,
+      "wins": 5,
+      "losses": 7,
+      "pf": 948,
+      "ps": 946
     },
     {
       "team": "Myenergy Reggio Calabria",

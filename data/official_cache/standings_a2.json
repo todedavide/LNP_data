@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:10:10.643587",
+  "updated_at": "2026-12-12T03:08:28.152526",
   "standings": [
     {
       "team": "Libertas Livorno 1947",
@@ -128,6 +128,15 @@
       "ps": 0
     },
     {
+      "team": "Wegreenit Urania Milano",
+      "pts": 8,
+      "gp": 14,
+      "wins": 4,
+      "losses": 10,
+      "pf": 0,
+      "ps": 0
+    },
+    {
       "team": "La T Tecnica Gema Montecatini",
       "pts": 8,
       "gp": 13,
@@ -139,17 +148,8 @@
     {
       "team": "ProValue Juvecaserta 2021",
       "pts": 8,
-      "gp": 13,
+      "gp": 14,
       "wins": 4,
-      "losses": 9,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "Wegreenit Urania Milano",
-      "pts": 6,
-      "gp": 13,
-      "wins": 3,
       "losses": 10,
       "pf": 0,
       "ps": 0

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:10:05.080683",
+  "updated_at": "2026-12-12T03:08:22.269082",
   "standings": [
     {
       "team": "Virtus Roma GVM",
@@ -9,6 +9,15 @@
       "losses": 2,
       "pf": 1076,
       "ps": 912
+    },
+    {
+      "team": "Ristopro Fabriano",
+      "pts": 18,
+      "gp": 13,
+      "wins": 9,
+      "losses": 4,
+      "pf": 1043,
+      "ps": 1014
     },
     {
       "team": "Benacquista Assicurazioni Latina",
@@ -27,15 +36,6 @@
       "losses": 4,
       "pf": 977,
       "ps": 878
-    },
-    {
-      "team": "Ristopro Fabriano",
-      "pts": 16,
-      "gp": 12,
-      "wins": 8,
-      "losses": 4,
-      "pf": 954,
-      "ps": 953
     },
     {
       "team": "Fabo Herons Montecatini",
@@ -148,11 +148,11 @@
     {
       "team": "Luiss Roma",
       "pts": 6,
-      "gp": 12,
+      "gp": 13,
       "wins": 3,
-      "losses": 9,
-      "pf": 946,
-      "ps": 1077
+      "losses": 10,
+      "pf": 1007,
+      "ps": 1166
     },
     {
       "team": "Consultinvest Loreto Pesaro",
