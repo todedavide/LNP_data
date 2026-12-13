@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T03:08:22.269082",
+  "updated_at": "2026-12-13T03:09:11.458560",
   "standings": [
     {
       "team": "Virtus Roma GVM",
       "pts": 22,
-      "gp": 13,
+      "gp": 14,
       "wins": 11,
-      "losses": 2,
-      "pf": 1076,
-      "ps": 912
+      "losses": 3,
+      "pf": 1155,
+      "ps": 996
     },
     {
       "team": "Ristopro Fabriano",
@@ -27,6 +27,15 @@
       "losses": 4,
       "pf": 971,
       "ps": 932
+    },
+    {
+      "team": "Sendero Mens Sana Siena",
+      "pts": 16,
+      "gp": 13,
+      "wins": 8,
+      "losses": 5,
+      "pf": 1076,
+      "ps": 1044
     },
     {
       "team": "Verodol CBD Pielle Livorno",
@@ -74,15 +83,6 @@
       "ps": 1000
     },
     {
-      "team": "Sendero Mens Sana Siena",
-      "pts": 14,
-      "gp": 12,
-      "wins": 7,
-      "losses": 5,
-      "pf": 992,
-      "ps": 965
-    },
-    {
       "team": "Felice Scandone Avellino",
       "pts": 12,
       "gp": 12,
@@ -121,11 +121,11 @@
     {
       "team": "Basketball Club Lucca",
       "pts": 8,
-      "gp": 12,
+      "gp": 13,
       "wins": 4,
-      "losses": 8,
-      "pf": 920,
-      "ps": 972
+      "losses": 9,
+      "pf": 1000,
+      "ps": 1060
     },
     {
       "team": "Allianz Pazienza Cestistica San Severo",
@@ -156,12 +156,12 @@
     },
     {
       "team": "Consultinvest Loreto Pesaro",
-      "pts": 2,
-      "gp": 12,
-      "wins": 1,
+      "pts": 4,
+      "gp": 13,
+      "wins": 2,
       "losses": 11,
-      "pf": 842,
-      "ps": 997
+      "pf": 930,
+      "ps": 1077
     }
   ]
 }

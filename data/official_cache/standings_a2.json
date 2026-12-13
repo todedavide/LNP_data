@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:08:28.152526",
+  "updated_at": "2026-12-13T03:09:17.181827",
   "standings": [
     {
       "team": "Libertas Livorno 1947",
@@ -11,20 +11,38 @@
       "ps": 0
     },
     {
-      "team": "Flats Service Fortitudo Bologna",
-      "pts": 22,
-      "gp": 13,
-      "wins": 11,
+      "team": "Halley Campania Avellino Basket",
+      "pts": 24,
+      "gp": 14,
+      "wins": 12,
       "losses": 2,
       "pf": 0,
       "ps": 0
     },
     {
-      "team": "Halley Campania Avellino Basket",
+      "team": "Flats Service Fortitudo Bologna",
       "pts": 22,
-      "gp": 13,
+      "gp": 14,
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
+      "pf": 0,
+      "ps": 0
+    },
+    {
+      "team": "RSR Sebastiani Rieti",
+      "pts": 20,
+      "gp": 14,
+      "wins": 10,
+      "losses": 4,
+      "pf": 0,
+      "ps": 0
+    },
+    {
+      "team": "Lumos Pistoia Basket",
+      "pts": 18,
+      "gp": 14,
+      "wins": 9,
+      "losses": 5,
       "pf": 0,
       "ps": 0
     },
@@ -38,29 +56,20 @@
       "ps": 0
     },
     {
-      "team": "Lumos Pistoia Basket",
-      "pts": 18,
-      "gp": 13,
-      "wins": 9,
-      "losses": 4,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "RSR Sebastiani Rieti",
-      "pts": 18,
-      "gp": 13,
-      "wins": 9,
-      "losses": 4,
-      "pf": 0,
-      "ps": 0
-    },
-    {
       "team": "Valtur Brindisi",
-      "pts": 16,
-      "gp": 13,
-      "wins": 8,
+      "pts": 18,
+      "gp": 14,
+      "wins": 9,
       "losses": 5,
+      "pf": 0,
+      "ps": 0
+    },
+    {
+      "team": "UEB Gesteco Cividale",
+      "pts": 16,
+      "gp": 14,
+      "wins": 8,
+      "losses": 6,
       "pf": 0,
       "ps": 0
     },
@@ -74,19 +83,19 @@
       "ps": 0
     },
     {
-      "team": "UEB Gesteco Cividale",
-      "pts": 14,
-      "gp": 13,
-      "wins": 7,
-      "losses": 6,
+      "team": "Banco di Sardegna Sassari",
+      "pts": 12,
+      "gp": 14,
+      "wins": 6,
+      "losses": 8,
       "pf": 0,
       "ps": 0
     },
     {
-      "team": "Banco di Sardegna Sassari",
+      "team": "Gemini Mestre",
       "pts": 12,
-      "gp": 13,
-      "wins": 6,
+      "gp": 14,
+      "wins": 7,
       "losses": 7,
       "pf": 0,
       "ps": 0
@@ -103,15 +112,6 @@
     {
       "team": "CMT Orange Tools Pesaro",
       "pts": 12,
-      "gp": 13,
-      "wins": 6,
-      "losses": 7,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "Gemini Mestre",
-      "pts": 10,
       "gp": 13,
       "wins": 6,
       "losses": 7,
@@ -139,9 +139,9 @@
     {
       "team": "La T Tecnica Gema Montecatini",
       "pts": 8,
-      "gp": 13,
+      "gp": 14,
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "pf": 0,
       "ps": 0
     },
@@ -157,9 +157,9 @@
     {
       "team": "Ferraroni Juvi Cremona 1952",
       "pts": 6,
-      "gp": 13,
+      "gp": 14,
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "pf": 0,
       "ps": 0
     },
