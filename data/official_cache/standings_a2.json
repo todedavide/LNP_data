@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T03:09:17.181827",
+  "updated_at": "2026-12-14T03:10:31.034858",
   "standings": [
     {
       "team": "Libertas Livorno 1947",
       "pts": 24,
-      "gp": 13,
+      "gp": 14,
       "wins": 12,
-      "losses": 1,
+      "losses": 2,
       "pf": 0,
       "ps": 0
     },
@@ -29,6 +29,15 @@
       "ps": 0
     },
     {
+      "team": "Dole Basket Rimini",
+      "pts": 20,
+      "gp": 14,
+      "wins": 10,
+      "losses": 4,
+      "pf": 0,
+      "ps": 0
+    },
+    {
       "team": "RSR Sebastiani Rieti",
       "pts": 20,
       "gp": 14,
@@ -47,15 +56,6 @@
       "ps": 0
     },
     {
-      "team": "Dole Basket Rimini",
-      "pts": 18,
-      "gp": 13,
-      "wins": 9,
-      "losses": 4,
-      "pf": 0,
-      "ps": 0
-    },
-    {
       "team": "Valtur Brindisi",
       "pts": 18,
       "gp": 14,
@@ -65,7 +65,7 @@
       "ps": 0
     },
     {
-      "team": "UEB Gesteco Cividale",
+      "team": "Reale Mutua Torino",
       "pts": 16,
       "gp": 14,
       "wins": 8,
@@ -74,10 +74,10 @@
       "ps": 0
     },
     {
-      "team": "Reale Mutua Torino",
-      "pts": 14,
-      "gp": 13,
-      "wins": 7,
+      "team": "UEB Gesteco Cividale",
+      "pts": 16,
+      "gp": 14,
+      "wins": 8,
       "losses": 6,
       "pf": 0,
       "ps": 0
@@ -103,26 +103,26 @@
     {
       "team": "Elachem Vigevano 1955",
       "pts": 12,
-      "gp": 13,
+      "gp": 14,
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
+      "pf": 0,
+      "ps": 0
+    },
+    {
+      "team": "Unieuro Forlì",
+      "pts": 12,
+      "gp": 14,
+      "wins": 6,
+      "losses": 8,
       "pf": 0,
       "ps": 0
     },
     {
       "team": "CMT Orange Tools Pesaro",
       "pts": 12,
-      "gp": 13,
+      "gp": 14,
       "wins": 6,
-      "losses": 7,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "Unieuro Forlì",
-      "pts": 10,
-      "gp": 13,
-      "wins": 5,
       "losses": 8,
       "pf": 0,
       "ps": 0
@@ -164,20 +164,20 @@
       "ps": 0
     },
     {
-      "team": "Sella Cento",
-      "pts": 4,
-      "gp": 13,
-      "wins": 2,
+      "team": "Crifo Wines Ruvo di Puglia",
+      "pts": 6,
+      "gp": 14,
+      "wins": 3,
       "losses": 11,
       "pf": 0,
       "ps": 0
     },
     {
-      "team": "Crifo Wines Ruvo di Puglia",
+      "team": "Sella Cento",
       "pts": 4,
-      "gp": 13,
+      "gp": 14,
       "wins": 2,
-      "losses": 11,
+      "losses": 12,
       "pf": 0,
       "ps": 0
     }
