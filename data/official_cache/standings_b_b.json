@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:07:46.653790",
+  "updated_at": "2026-12-20T03:08:01.051844",
   "standings": [
     {
       "team": "Virtus Roma GVM",
@@ -83,6 +83,15 @@
       "ps": 1126
     },
     {
+      "team": "Felice Scandone Avellino",
+      "pts": 14,
+      "gp": 15,
+      "wins": 7,
+      "losses": 8,
+      "pf": 1127,
+      "ps": 1146
+    },
+    {
       "team": "Umana San Giobbe Chiusi",
       "pts": 14,
       "gp": 14,
@@ -90,15 +99,6 @@
       "losses": 7,
       "pf": 1158,
       "ps": 1128
-    },
-    {
-      "team": "Felice Scandone Avellino",
-      "pts": 12,
-      "gp": 14,
-      "wins": 6,
-      "losses": 8,
-      "pf": 1047,
-      "ps": 1072
     },
     {
       "team": "Allianz Pazienza Cestistica San Severo",
@@ -157,11 +157,11 @@
     {
       "team": "Consultinvest Loreto Pesaro",
       "pts": 4,
-      "gp": 14,
+      "gp": 15,
       "wins": 2,
-      "losses": 12,
-      "pf": 992,
-      "ps": 1165
+      "losses": 13,
+      "pf": 1066,
+      "ps": 1245
     }
   ]
 }

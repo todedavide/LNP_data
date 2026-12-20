@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:07:52.211776",
+  "updated_at": "2026-12-20T03:08:06.765540",
   "standings": [
     {
       "team": "Libertas Livorno 1947",
@@ -29,6 +29,15 @@
       "ps": 0
     },
     {
+      "team": "Lumos Pistoia Basket",
+      "pts": 22,
+      "gp": 16,
+      "wins": 11,
+      "losses": 5,
+      "pf": 0,
+      "ps": 0
+    },
+    {
       "team": "Dole Basket Rimini",
       "pts": 22,
       "gp": 15,
@@ -39,15 +48,6 @@
     },
     {
       "team": "RSR Sebastiani Rieti",
-      "pts": 20,
-      "gp": 15,
-      "wins": 10,
-      "losses": 5,
-      "pf": 0,
-      "ps": 0
-    },
-    {
-      "team": "Lumos Pistoia Basket",
       "pts": 20,
       "gp": 15,
       "wins": 10,
@@ -94,9 +94,9 @@
     {
       "team": "Elachem Vigevano 1955",
       "pts": 14,
-      "gp": 15,
+      "gp": 16,
       "wins": 7,
-      "losses": 8,
+      "losses": 9,
       "pf": 0,
       "ps": 0
     },
@@ -112,9 +112,9 @@
     {
       "team": "Gemini Mestre",
       "pts": 12,
-      "gp": 15,
+      "gp": 16,
       "wins": 7,
-      "losses": 8,
+      "losses": 9,
       "pf": 0,
       "ps": 0
     },
@@ -128,16 +128,16 @@
       "ps": 0
     },
     {
-      "team": "Crifo Wines Ruvo di Puglia",
-      "pts": 8,
-      "gp": 15,
-      "wins": 4,
+      "team": "Wegreenit Urania Milano",
+      "pts": 10,
+      "gp": 16,
+      "wins": 5,
       "losses": 11,
       "pf": 0,
       "ps": 0
     },
     {
-      "team": "Wegreenit Urania Milano",
+      "team": "Crifo Wines Ruvo di Puglia",
       "pts": 8,
       "gp": 15,
       "wins": 4,
