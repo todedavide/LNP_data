@@ -1,176 +1,176 @@
 {
-  "updated_at": "2026-12-20T03:07:54.289393",
+  "updated_at": "2026-12-21T03:08:34.749829",
   "standings": [
     {
       "team": "LuxArm Lumezzane",
-      "pts": 22,
-      "gp": 14,
-      "wins": 11,
+      "pts": 24,
+      "gp": 15,
+      "wins": 12,
       "losses": 3,
-      "pf": 1042,
-      "ps": 975
+      "pf": 1108,
+      "ps": 1036
+    },
+    {
+      "team": "UCC Assigeco Piacenza",
+      "pts": 22,
+      "gp": 15,
+      "wins": 11,
+      "losses": 4,
+      "pf": 1172,
+      "ps": 1046
     },
     {
       "team": "A2A Leonessa Brescia",
       "pts": 20,
-      "gp": 14,
+      "gp": 15,
       "wins": 10,
-      "losses": 4,
-      "pf": 1090,
-      "ps": 1040
-    },
-    {
-      "team": "UCC Assigeco Piacenza",
-      "pts": 20,
-      "gp": 14,
-      "wins": 10,
-      "losses": 4,
-      "pf": 1094,
-      "ps": 977
+      "losses": 5,
+      "pf": 1151,
+      "ps": 1106
     },
     {
       "team": "Logiman Orzinuovi",
       "pts": 18,
-      "gp": 14,
+      "gp": 15,
       "wins": 9,
-      "losses": 5,
-      "pf": 1116,
-      "ps": 1004
+      "losses": 6,
+      "pf": 1190,
+      "ps": 1082
     },
     {
       "team": "SAE Scientifica-Soevis Legnano Knights",
-      "pts": 16,
-      "gp": 14,
-      "wins": 8,
+      "pts": 18,
+      "gp": 15,
+      "wins": 9,
       "losses": 6,
-      "pf": 965,
-      "ps": 939
+      "pf": 1055,
+      "ps": 1003
     },
     {
       "team": "Rimadesio Desio",
-      "pts": 16,
-      "gp": 14,
-      "wins": 8,
+      "pts": 18,
+      "gp": 15,
+      "wins": 9,
       "losses": 6,
-      "pf": 1063,
-      "ps": 1051
+      "pf": 1139,
+      "ps": 1125
+    },
+    {
+      "team": "Siaz Basket Piazza Armerina",
+      "pts": 18,
+      "gp": 15,
+      "wins": 9,
+      "losses": 6,
+      "pf": 1148,
+      "ps": 1063
+    },
+    {
+      "team": "TAV Treviglio Brianza Basket",
+      "pts": 16,
+      "gp": 15,
+      "wins": 8,
+      "losses": 7,
+      "pf": 1133,
+      "ps": 1126
     },
     {
       "team": "Moncada Energy Agrigento",
       "pts": 16,
-      "gp": 14,
+      "gp": 15,
       "wins": 8,
-      "losses": 6,
-      "pf": 1074,
-      "ps": 1022
+      "losses": 7,
+      "pf": 1154,
+      "ps": 1104
     },
     {
       "team": "Infodrive Capo d'Orlando",
       "pts": 16,
-      "gp": 14,
+      "gp": 15,
       "wins": 8,
-      "losses": 6,
-      "pf": 1085,
-      "ps": 1096
-    },
-    {
-      "team": "Siaz Basket Piazza Armerina",
-      "pts": 16,
-      "gp": 14,
-      "wins": 8,
-      "losses": 6,
-      "pf": 1066,
-      "ps": 983
-    },
-    {
-      "team": "TAV Treviglio Brianza Basket",
-      "pts": 14,
-      "gp": 14,
-      "wins": 7,
       "losses": 7,
-      "pf": 1055,
-      "ps": 1052
+      "pf": 1156,
+      "ps": 1183
     },
     {
-      "team": "Andrea Costa Imola",
-      "pts": 12,
-      "gp": 14,
-      "wins": 6,
+      "team": "Adamant Ferrara",
+      "pts": 14,
+      "gp": 15,
+      "wins": 7,
       "losses": 8,
-      "pf": 895,
-      "ps": 1014
+      "pf": 1065,
+      "ps": 1120
     },
     {
       "team": "Fiorenzuola Bees",
       "pts": 12,
-      "gp": 14,
+      "gp": 15,
       "wins": 6,
-      "losses": 8,
-      "pf": 1089,
-      "ps": 1076
+      "losses": 9,
+      "pf": 1165,
+      "ps": 1166
     },
     {
-      "team": "Adamant Ferrara",
+      "team": "Andrea Costa Imola",
       "pts": 12,
-      "gp": 14,
+      "gp": 15,
       "wins": 6,
-      "losses": 8,
-      "pf": 971,
-      "ps": 1036
+      "losses": 9,
+      "pf": 964,
+      "ps": 1092
+    },
+    {
+      "team": "Myenergy Reggio Calabria",
+      "pts": 10,
+      "gp": 15,
+      "wins": 5,
+      "losses": 10,
+      "pf": 1047,
+      "ps": 1075
     },
     {
       "team": "Rucker San Vendemiano",
       "pts": 10,
-      "gp": 14,
+      "gp": 15,
       "wins": 5,
-      "losses": 9,
-      "pf": 1094,
-      "ps": 1090
+      "losses": 10,
+      "pf": 1168,
+      "ps": 1166
     },
     {
       "team": "LTC Group Sangiorgese Basket",
       "pts": 10,
-      "gp": 14,
+      "gp": 15,
       "wins": 5,
-      "losses": 9,
-      "pf": 1010,
-      "ps": 1072
+      "losses": 10,
+      "pf": 1094,
+      "ps": 1166
     },
     {
       "team": "Paffoni Fulgor Basket Omegna",
       "pts": 10,
-      "gp": 14,
+      "gp": 15,
       "wins": 5,
-      "losses": 9,
-      "pf": 1020,
-      "ps": 1086
-    },
-    {
-      "team": "Myenergy Reggio Calabria",
-      "pts": 8,
-      "gp": 14,
-      "wins": 4,
       "losses": 10,
-      "pf": 960,
-      "ps": 1004
+      "pf": 1084,
+      "ps": 1176
     },
     {
       "team": "S4 Energia Vicenza",
-      "pts": 4,
-      "gp": 14,
-      "wins": 2,
+      "pts": 6,
+      "gp": 15,
+      "wins": 3,
       "losses": 12,
-      "pf": 1002,
-      "ps": 1174
+      "pf": 1092,
+      "ps": 1250
     },
     {
       "team": "LuxArm Lumezzane",
-      "pts": 22,
-      "gp": 14,
-      "wins": 11,
+      "pts": 24,
+      "gp": 15,
+      "wins": 12,
       "losses": 3,
-      "pf": 1042,
-      "ps": 975
+      "pf": 1108,
+      "ps": 1036
     }
   ]
 }
