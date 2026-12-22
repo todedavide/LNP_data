@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:08:41.537710",
+  "updated_at": "2026-12-22T03:07:37.291158",
   "standings": [
     {
       "team": "Virtus Roma GVM",
@@ -30,12 +30,12 @@
     },
     {
       "team": "Fabo Herons Montecatini",
-      "pts": 18,
-      "gp": 14,
-      "wins": 9,
+      "pts": 20,
+      "gp": 15,
+      "wins": 10,
       "losses": 5,
-      "pf": 1049,
-      "ps": 1055
+      "pf": 1122,
+      "ps": 1118
     },
     {
       "team": "Verodol CBD Pielle Livorno",
@@ -148,11 +148,11 @@
     {
       "team": "Luiss Roma",
       "pts": 8,
-      "gp": 14,
+      "gp": 15,
       "wins": 4,
-      "losses": 10,
-      "pf": 1101,
-      "ps": 1255
+      "losses": 11,
+      "pf": 1164,
+      "ps": 1328
     },
     {
       "team": "Consultinvest Loreto Pesaro",
