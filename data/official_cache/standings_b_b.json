@@ -1,167 +1,167 @@
 {
-  "updated_at": "2026-12-30T03:07:20.399603",
+  "updated_at": "2026-12-31T03:07:39.576983",
   "standings": [
     {
       "team": "Virtus Roma GVM",
-      "pts": 24,
-      "gp": 15,
-      "wins": 12,
+      "pts": 26,
+      "gp": 16,
+      "wins": 13,
       "losses": 3,
-      "pf": 1246,
-      "ps": 1072
+      "pf": 1326,
+      "ps": 1137
     },
     {
       "team": "Benacquista Assicurazioni Latina",
-      "pts": 22,
-      "gp": 15,
-      "wins": 11,
+      "pts": 24,
+      "gp": 16,
+      "wins": 12,
       "losses": 4,
-      "pf": 1220,
-      "ps": 1134
+      "pf": 1302,
+      "ps": 1206
     },
     {
       "team": "Sendero Mens Sana Siena",
-      "pts": 20,
-      "gp": 15,
-      "wins": 10,
+      "pts": 22,
+      "gp": 16,
+      "wins": 11,
       "losses": 5,
-      "pf": 1237,
-      "ps": 1198
+      "pf": 1325,
+      "ps": 1265
     },
     {
       "team": "Fabo Herons Montecatini",
-      "pts": 20,
-      "gp": 15,
-      "wins": 10,
+      "pts": 22,
+      "gp": 16,
+      "wins": 11,
       "losses": 5,
-      "pf": 1122,
-      "ps": 1118
+      "pf": 1196,
+      "ps": 1177
     },
     {
       "team": "Verodol CBD Pielle Livorno",
-      "pts": 18,
-      "gp": 15,
-      "wins": 9,
+      "pts": 20,
+      "gp": 16,
+      "wins": 10,
       "losses": 6,
-      "pf": 1213,
-      "ps": 1082
+      "pf": 1289,
+      "ps": 1148
     },
     {
       "team": "Tema Sinergie Faenza",
       "pts": 18,
-      "gp": 15,
+      "gp": 16,
       "wins": 9,
-      "losses": 6,
-      "pf": 1246,
-      "ps": 1144
+      "losses": 7,
+      "pf": 1312,
+      "ps": 1220
     },
     {
       "team": "Ristopro Fabriano",
       "pts": 18,
-      "gp": 15,
+      "gp": 16,
       "wins": 9,
-      "losses": 6,
-      "pf": 1225,
-      "ps": 1215
-    },
-    {
-      "team": "Liofilchem Roseto",
-      "pts": 16,
-      "gp": 15,
-      "wins": 8,
       "losses": 7,
-      "pf": 1275,
-      "ps": 1201
+      "pf": 1296,
+      "ps": 1288
     },
     {
       "team": "Skills4u Napoli Est",
-      "pts": 16,
-      "gp": 15,
-      "wins": 8,
+      "pts": 18,
+      "gp": 16,
+      "wins": 9,
       "losses": 7,
-      "pf": 1222,
-      "ps": 1249
+      "pf": 1293,
+      "ps": 1316
+    },
+    {
+      "team": "Liofilchem Roseto",
+      "pts": 18,
+      "gp": 16,
+      "wins": 9,
+      "losses": 7,
+      "pf": 1352,
+      "ps": 1276
     },
     {
       "team": "Umana San Giobbe Chiusi",
       "pts": 16,
-      "gp": 15,
+      "gp": 16,
       "wins": 8,
-      "losses": 7,
-      "pf": 1256,
-      "ps": 1213
+      "losses": 8,
+      "pf": 1323,
+      "ps": 1301
+    },
+    {
+      "team": "Consorzio Leonardo Dany Quarrata",
+      "pts": 14,
+      "gp": 16,
+      "wins": 7,
+      "losses": 9,
+      "pf": 1270,
+      "ps": 1280
     },
     {
       "team": "Felice Scandone Avellino",
       "pts": 14,
-      "gp": 15,
+      "gp": 16,
       "wins": 7,
-      "losses": 8,
-      "pf": 1127,
-      "ps": 1146
+      "losses": 9,
+      "pf": 1186,
+      "ps": 1220
     },
     {
       "team": "Allianz Pazienza Cestistica San Severo",
       "pts": 14,
-      "gp": 15,
+      "gp": 16,
       "wins": 7,
-      "losses": 8,
-      "pf": 1210,
-      "ps": 1242
-    },
-    {
-      "team": "Consorzio Leonardo Dany Quarrata",
-      "pts": 12,
-      "gp": 15,
-      "wins": 6,
       "losses": 9,
-      "pf": 1166,
-      "ps": 1188
+      "pf": 1282,
+      "ps": 1324
     },
     {
-      "team": "Basketball Club Lucca",
-      "pts": 10,
-      "gp": 15,
-      "wins": 5,
+      "team": "OraSì Ravenna",
+      "pts": 12,
+      "gp": 16,
+      "wins": 6,
       "losses": 10,
-      "pf": 1144,
-      "ps": 1213
+      "pf": 1220,
+      "ps": 1292
     },
     {
       "team": "Solbat Golfo Piombino",
       "pts": 10,
-      "gp": 15,
+      "gp": 16,
       "wins": 5,
-      "losses": 10,
-      "pf": 1120,
-      "ps": 1197
+      "losses": 11,
+      "pf": 1187,
+      "ps": 1268
     },
     {
-      "team": "OraSì Ravenna",
+      "team": "Basketball Club Lucca",
       "pts": 10,
-      "gp": 15,
+      "gp": 16,
       "wins": 5,
-      "losses": 10,
-      "pf": 1147,
-      "ps": 1221
+      "losses": 11,
+      "pf": 1219,
+      "ps": 1290
     },
     {
       "team": "Luiss Roma",
       "pts": 8,
-      "gp": 15,
+      "gp": 16,
       "wins": 4,
-      "losses": 11,
-      "pf": 1164,
-      "ps": 1328
+      "losses": 12,
+      "pf": 1229,
+      "ps": 1408
     },
     {
       "team": "Consultinvest Loreto Pesaro",
       "pts": 4,
-      "gp": 15,
+      "gp": 16,
       "wins": 2,
-      "losses": 13,
-      "pf": 1066,
-      "ps": 1245
+      "losses": 14,
+      "pf": 1158,
+      "ps": 1349
     }
   ]
 }
